@@ -1,0 +1,6 @@
+data/
+dataset/
+test/
+*.pth
+*.pt
+results/
